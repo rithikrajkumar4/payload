@@ -118,4 +118,4 @@ export default [
       'payload/valid-code-block-languages': 'error',
     },
   },
-]
+];
